@@ -5,8 +5,8 @@ X and O is a game for two players who take turns marking the spaces in a three-b
 
 ## Game
 Players
-- X
-- O
+- X.
+- O.
 
 Turn
 - When the game starts the turn is X. 
@@ -16,15 +16,16 @@ Turn
 - Given the turn is O when O marks then the turn is X.
 
 Winner
-- Given the turn marked a space when three of its marks in a horizontal, vertical, or diagonal row then the turn wins
-- When there is a winner the game stops
+- When the game starts the winner is empty.
+- Given the turn marked a space when three of its marks in a horizontal, vertical, or diagonal row then the winner is the turn.
+- When the winner is not empty then the game stops.
 
 ### Grid
-- Width is 3
-- Height is 3
+- Width is 3.
+- Height is 3.
 
 #### Space
-- When the game starts the space is empty
-- Given a space is empty when the turn marks then the space is turn
-- Given a space is not empty then the turn can not mark the space
+- When the game starts the space is empty.
+- Given a space is empty when the turn marks then the space is turn.
+- Given a space is not empty then the turn can not mark the space.
 
